@@ -15,7 +15,7 @@ It builds on the [What Do They Pay?](https://datafortaxjustice.net/what-do-they-
 
 ## What data should we have?
 
-*Update on the data fields that we have from various CBCR mechanism*
+*Update on the data fields that we have from various CBCR mechanisms / reporting requirements / standards (e.g. OECD, GRI)*
 
 ## How might this data be connected with other relevant data projects?
 
